@@ -1,0 +1,49 @@
+# Logs
+logs/*
+!logs/.gitkeep
+*.log
+*.db
+
+# Sensitive information
+config/keys/transfer_key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+
+# Test files
+sender/outbox/*
+!sender/outbox/.gitkeep
+sender/sent/*
+!sender/sent/.gitkeep
+receiver/inbox/*
+!receiver/inbox/.gitkeep
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
